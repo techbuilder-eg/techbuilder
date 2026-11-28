@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tech builder | ابنِ أنظمة شركتك بسرعة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--bg2:#f1f6fd;--card:#fff;--text:#0f2038;--muted:#5a6b82;--blue:#1d5fb4;--blue2:#2f80ed;--line:#dce6f5;--on-blue:#fff;--shadow:0 8px 30px rgba(29,95,180,.12);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1424;--bg2:#101d33;--card:#13233d;--text:#eaf1fc;--muted:#9fb1cc;--blue:#4a97f5;--blue2:#2f80ed;--line:#223a5e;--shadow:0 8px 30px rgba(0,0,0,.35);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1424;--bg2:#101d33;--card:#13233d;--text:#eaf1fc;--muted:#9fb1cc;--blue:#4a97f5;--blue2:#2f80ed;--line:#223a5e;--shadow:0 8px 30px rgba(0,0,0,.35);color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Cairo",Tahoma,Arial,sans-serif;line-height:1.8}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.wrap{max-width:1100px;margin:auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:11}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem;color:var(--text);text-decoration:none}
+.brand svg{width:38px;height:38px}
+.links{display:flex;gap:22px;align-items:center}
+.links a{color:var(--muted);text-decoration:none;font-weight:600}
+.links a:hover{color:var(--blue)}
+.btn{display:inline-block;background:var(--blue);color:var(--on-blue)!important;padding:10px 22px;border-radius:12px;font-weight:700;text-decoration:none;border:0;box-shadow:var(--shadow)}
+.btn.ghost{background:transparent;color:var(--blue)!important;border:2px solid var(--blue);box-shadow:none}
+.hero{background:linear-gradient(180deg,var(--bg2),var(--bg));padding:70px 0 60px}
+.hero .wrap{text-align:center}
+.tag{display:inline-block;background:var(--bg2);color:var(--blue);border:1px solid var(--line);padding:4px 14px;border-radius:99px;font-weight:700;font-size:.9rem}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.35;margin:14px 0;font-weight:800}
+h1 span{color:var(--blue)}
+.hero p{color:var(--muted);font-size:1.1rem;max-width:620px;margin:0 auto}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px;justify-content:center}
+.mock{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden;direction:ltr}
+.bar{display:flex;gap:6px;padding:12px 14px;background:var(--bg2);border-bottom:1px solid var(--line)}
+.bar i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.code{padding:18px;font-family:Consolas,monospace;font-size:.85rem;line-height:1.9;color:var(--muted)}
+.code b{color:var(--blue)}
+.pill{margin:0 18px 18px;display:flex;gap:8px;flex-wrap:wrap}
+.pill em{font-style:normal;background:var(--bg2);color:var(--blue);padding:3px 12px;border-radius:99px;font-size:.8rem;font-weight:600;font-family:"Cairo",sans-serif}
+section{padding:70px 0}
+.alt{background:var(--bg2)}
+h2{font-size:clamp(1.6rem,3.5vw,2.2rem);text-align:center;margin:0 0 8px;font-weight:800}
+.sub{text-align:center;color:var(--muted);margin:0 auto 40px;max-width:560px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.ico{width:46px;height:46px;border-radius:12px;background:var(--blue);color:var(--on-blue);display:grid;place-items:center;font-size:1.3rem;margin-bottom:12px}
+.card h3{margin:0 0 6px;font-size:1.1rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.steps .num{width:42px;height:42px;border-radius:50%;background:var(--blue);color:var(--on-blue);display:grid;place-items:center;font-weight:800;margin-bottom:10px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;text-align:center}
+.stats b{display:block;font-size:2.2rem;color:var(--blue);font-weight:800}
+.stats span{color:var(--muted)}
+.final{background:var(--blue);color:var(--on-blue);text-align:center;border-radius:24px;padding:50px 24px}
+.final h2{color:var(--on-blue)}
+.final p{opacity:.9;margin:0 0 22px}
+.final .btn{background:#fff;color:#1d5fb4!important}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);text-align:center;font-size:.9rem}
+@media(max-width:820px){.hero .wrap,.grid,.stats{grid-template-columns:1fr 1fr}.hero .wrap{grid-template-columns:1fr}.links a:not(.btn){display:none}}
+@media(max-width:560px){.grid,.stats{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#top"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1d5fb4"/><path d="M26 20 14 32l12 12M38 20l12 12-12 12M35 18 29 46" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Tech builder</a>
+<div class="links"><a href="#features">المميزات</a><a href="#how">إزاي بيشتغل</a><a href="#contact">تواصل معنا</a><a class="btn" href="#contact">اطلب عرض تجريبي</a></div>
+</nav></div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<div>
+<span class="tag">حلول برمجية للشركات</span>
+<h1>ابنِ أنظمة شركتك <span>بسرعة وبدون تعقيد</span> مع Tech builder</h1>
+<p>منصة متكاملة تساعد فريقك على تصميم وبناء وتشغيل الأنظمة والتطبيقات الداخلية للشركة في وقت قياسي، بأمان عالي وتكلفة أقل.</p>
+<div class="cta"><a class="btn" href="#contact">ابدأ الآن</a><a class="btn ghost" href="#features">اكتشف المميزات</a></div>
+</div>
+</div></div>
+
+<section id="features"><div class="wrap">
+<h2>كل اللي شركتك محتاجاه في مكان واحد</h2>
+<p class="sub">أدوات مصممة خصيصًا لاحتياجات الشركات بمختلف أحجامها.</p>
+<div class="grid">
+<div class="card"><div class="ico">⚡</div><h3>بناء سريع</h3><p>حوّل فكرتك لنظام شغال في أيام بدل شهور بقوالب وأدوات جاهزة.</p></div>
+<div class="card"><div class="ico">🔒</div><h3>أمان على مستوى الشركات</h3><p>صلاحيات مرنة للمستخدمين وتشفير للبيانات وسجل كامل للعمليات.</p></div>
+<div class="card"><div class="ico">🔗</div><h3>تكامل سهل</h3><p>اربط النظام بأدواتك الحالية وقواعد البيانات من غير تعقيدات.</p></div>
+<div class="card"><div class="ico">📊</div><h3>تقارير ولوحات تحكم</h3><p>تابع أداء الشركة لحظة بلحظة بلوحات بيانات واضحة وقابلة للتخصيص.</p></div>
+<div class="card"><div class="ico">👥</div><h3>تعاون الفريق</h3><p>اشتغلوا مع بعض على نفس المشروع مع تتبع التعديلات والمهام.</p></div>
+<div class="card"><div class="ico">📈</div><h3>بيكبر معاك</h3><p>بنية قابلة للتوسع تدعم نمو شركتك من فريق صغير لمئات المستخدمين.</p></div>
+</div></div></section>
+
+<section id="how" class="alt"><div class="wrap">
+<h2>إزاي بيشتغل؟</h2>
+<p class="sub">ثلاث خطوات بسيطة بين فكرتك والنظام الجاهز.</p>
+<div class="grid steps">
+<div class="card"><div class="num">1</div><h3>حدّد احتياجك</h3><p>اختار القالب أو ابدأ من الصفر حسب طبيعة شغلك.</p></div>
+<div class="card"><div class="num">2</div><h3>صمّم وخصّص</h3><p>ضيف الشاشات والوظائف وارفع بيانات شركتك بسهولة.</p></div>
+<div class="card"><div class="num">3</div><h3>شغّل وتابع</h3><p>انشر النظام لفريقك بضغطة واحدة وتابع الأداء والتحديثات.</p></div>
+</div></div></section>
+
+<section><div class="wrap"><div class="stats">
+<div><b>+120</b><span>شركة بتثق فينا</span></div>
+<div><b>99.9%</b><span>وقت تشغيل</span></div>
+<div><b>70%</b><span>توفير في وقت التطوير</span></div>
+<div><b>24/7</b><span>دعم فني</span></div>
+</div></div></section>
+
+<section id="contact" style="padding-top:0"><div class="wrap">
+<div class="final">
+<h2>جاهز تطوّر شغل شركتك؟</h2>
+<p>تواصل معنا واحجز عرض تجريبي مجاني يناسب احتياجات شركتك.</p>
+
+</div></div></section>
+</main>
+<footer><div class="wrap">© 2026 Tech builder — جميع الحقوق محفوظة</div></footer>
+</body>
+</html>
